@@ -1,0 +1,22 @@
+{
+  "title": "COD: control software for a wavelength-resolved circularly polarized light photocurrent setup",
+  "upload_type": "software",
+  "description": "<p>Python and PyQt5 control software for the Chiro-Optical Device (COD), a home-built setup for wavelength-resolved detection of circularly polarized light (CPL) photocurrents. The software controls a SpectraPro-275 monochromator, a PEM-200 photoelastic modulator and an SR830 lock-in amplifier, and reconstructs the photocurrents under left- and right-handed CPL and the photocurrent dissymmetry factor.</p>",
+  "creators": [
+    {
+      "name": "Erdene-Ochir, Otgonbayar",
+      "affiliation": "Department of Chemistry, University of Cologne"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "circularly polarized light",
+    "CPL detection",
+    "photoelastic modulator",
+    "lock-in amplifier",
+    "instrument control",
+    "chiroptical spectroscopy",
+    "PyQt5"
+  ],
+  "access_right": "open"
+}
